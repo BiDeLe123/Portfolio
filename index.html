@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deneil Betfarhad — Portfolio</title>
+<meta name="claude:search" content="A product design portfolio website with a home section, project cards and a full case study for a mobile app concept called iConnect. Visitors scroll through the problem, research, design decisions and Figma screens. Deep purple and green colour fields with large type, like a student UX portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121019);--ink:light-dark(#1b1726,#ece9f4);--mute:light-dark(#5d576b,#aaa3bb);--line:light-dark(#e7e3ef,#2c2838);--soft:light-dark(#f4f1f9,#1c1927);--plum:#4a3f6b;--plum2:light-dark(#4a3f6b,#b7a9e6);--leaf:#3d6b45;--pop:#e0447a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:800;letter-spacing:-.02em}
+h3{font-size:20px;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+img{display:block;max-width:100%;height:auto}
+.note{border:1.5px dashed #c99a1c;background:light-dark(#fff8e1,#2b2412);color:light-dark(#5c4708,#f0d68a);padding:12px 16px;border-radius:10px;font-size:14.5px;margin:16px 0}
+.note b{font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+header.top b{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:17px}
+header.top nav{display:flex;gap:22px;font-size:15px}
+header.top nav a{text-decoration:none;color:var(--mute)}
+header.top nav a:hover{color:var(--ink)}
+@media(max-width:600px){header.top nav{gap:14px;font-size:14px}header.top nav a:nth-child(2){display:none}}
+</style>
+<header class="top"><div class="wrap"><b>Deneil Betfarhad</b><nav><a href="#work">Work</a><a href="#iconnect">iConnect</a><a href="#ifc">IFC recruitment</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{background:var(--plum);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:0}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-.03em}
+.hero p{font-size:18px;color:#e2dcf3;max-width:34em;margin:18px 0 26px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:56px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.w{background:#fff;color:var(--plum)}
+.btn.o{border:1.5px solid #ffffff88;color:#fff}
+.phones{display:flex;gap:14px;align-items:flex-end;justify-content:center;align-self:end}
+.phones img{width:31%;border-radius:22px 22px 0 0;box-shadow:0 -10px 40px #0004}
+.phones img:nth-child(2){width:36%}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.hero .cta{padding-bottom:8px}}
+</style>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Designing simple tools for the people who need them most.</h1>
+    <p>I'm an Informatics student at the University of Washington (B.S. expected June 2028), minoring in Business Administration and Applied Mathematics. I focus on user research, wireframing and prototyping.</p>
+    <div class="cta"><a class="btn w" href="#iconnect">Read the iConnect case study</a><a class="btn o" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="phones">
+    <img src="img/signup.jpg" alt="Sign-up screen asking 'What's your number?'">
+    <img src="img/calendar.jpg" alt="Calendar screen with medication reminders and a doctor's appointment">
+    <img src="img/meeting.jpg" alt="Appointment details screen with a task list">
+  </div>
+</div></section>
+
+<style>
+#work{padding:80px 0 40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;background:var(--bg);transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card .pic{height:260px;display:flex;align-items:flex-end;justify-content:center;gap:12px;padding:28px 28px 0}
+.card .pic img{width:30%;border-radius:14px 14px 0 0}
+.card .txt{padding:22px 24px 26px}
+.card .tags{font-size:13.5px;color:var(--mute);margin:6px 0 10px}
+.card p{margin:0;color:var(--mute)}
+.card .go{display:inline-block;margin-top:14px;font-weight:600;color:var(--plum2)}
+.pp{background:linear-gradient(var(--leaf),var(--leaf));color:#fff;align-items:center!important;padding:28px!important}
+.pp div{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,36px);line-height:1.1;text-align:center}
+.pp small{display:block;font-family:Inter;font-weight:500;font-size:15px;opacity:.85;margin-top:10px}
+</style>
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="cards">
+    <a class="card" href="#iconnect">
+      <div class="pic" style="background:var(--plum)"><img src="img/intro.jpg" alt=""><img src="img/addcontacts.jpg" alt=""><img src="img/vui3.jpg" alt=""></div>
+      <div class="txt"><h3>iConnect</h3><div class="tags">Mobile app concept · User research · Figma · Nov 2024</div>
+      <p>A mobile app concept to improve communication among elderly patients, their families, and healthcare workers.</p><span class="go">Read case study →</span></div>
+    </a>
+    <a class="card" href="https://husky-informatics-roadmap.lovable.app">
+      <div class="pic pp"><div>Informatics Pathway Planner<small>Live web prototype</small></div></div>
+      <div class="txt"><h3>Informatics Pathway Planner</h3><div class="tags">Web app · Prototyping · Lovable · Oct 2026</div>
+      <p>A course-planning web app that maps out upcoming quarters for UW Informatics students and tracks completed and remaining classes. I tested it with 10 users over 3 rounds, adding summer quarter planning after users asked for it.</p><span class="go">Open live prototype ↗</span></div>
+    </a>
+    <a class="card" href="#ifc">
+      <div class="pic pp" style="background:#1f2a44"><div>30 → 90<small>Recruitment sign-ups across 26 chapters</small></div></div>
+      <div class="txt"><h3>Redesigning UW fraternity recruitment</h3><div class="tags">Process redesign · Stakeholders · Outreach · 2026</div>
+      <p>As IFC Director of Recruitment, I rebuilt how students hear about, sign up for, and go through Primary Recruitment.</p><span class="go">Read case study →</span></div>
+    </a>
+  </div>
+  <div class="note"><b>Draft note:</b> The Pathway Planner needs its own case study with screenshots. Send me screenshots of the app (ideally from each round of testing), and I'll build it.</div>
+</div></section>
+
+<style>
+.cs-hero{background:var(--plum);color:#fff;margin-top:40px}
+.cs-hero .wrap{padding-top:64px;padding-bottom:64px}
+.cs-hero .kick{color:#cfc5ee;font-weight:600;font-size:15px}
+.cs-hero h2{font-size:clamp(36px,5.5vw,60px);margin:8px 0 16px}
+.cs-hero p{font-size:19px;color:#e2dcf3;max-width:40em;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;margin-top:36px;padding-top:28px;border-top:1px solid #ffffff33}
+.facts dt{font-size:13.5px;color:#cfc5ee}
+.facts dd{margin:4px 0 0;font-weight:600}
+.cs-hero .note{margin-top:20px}
+.role{margin-top:28px;font-size:17px;color:#fff;max-width:46em;background:#ffffff14;border-radius:12px;padding:16px 20px}
+</style>
+<section id="iconnect" class="cs-hero"><div class="wrap">
+  <div class="kick">Case study</div>
+  <h2>iConnect</h2>
+  <p>A mobile app concept that keeps elderly patients, their families, and their healthcare workers in touch through messaging, calls, a shared calendar, and a voice assistant.</p>
+  <dl class="facts">
+    <div><dt>Timeline</dt><dd>Nov 2024</dd></div>
+    <div><dt>My role</dt><dd>Project lead &amp; designer</dd></div>
+    <div><dt>Context</dt><dd>UW course project, team of 3</dd></div>
+    <div><dt>Tools</dt><dd>Figma</dd></div>
+    <div><dt>Methods</dt><dd>Interviews, personas, wireframes, prototyping</dd></div>
+  </dl>
+  <div class="role"><b>My role.</b> iConnect was my idea. I led a team of three and kept the project on schedule. I designed the app's layout and built the screens in Figma, and I delegated the research and content work to my two teammates.</div>
+  <div class="note"><b>Draft note:</b> Confirm the course name (the Figma file is named "info-200-proj").</div>
+</div></section>
+
+<style>
+.sec{padding:72px 0;border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px}
+.two .lbl{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:15px;color:var(--plum2)}
+.two h3{font-size:clamp(24px,3vw,32px);margin-top:6px}
+.two p{margin:0 0 14px;max-width:62ch}
+.big{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:clamp(56px,8vw,88px);line-height:1;color:var(--plum2)}
+@media(max-width:780px){.two{grid-template-columns:1fr;gap:16px}}
+</style>
+<section class="sec"><div class="wrap two">
+  <div><div class="lbl">The problem</div><h3>Three groups, one conversation that keeps breaking down.</h3></div>
+  <div>
+    <p>Elderly patients often depend on family members and healthcare workers to stay on top of appointments and medications. iConnect explored how a single app could make that communication easier for everyone involved.</p>
+    <div class="note"><b>Draft note:</b> Replace this with the problem statement from your design report, in 2–3 sentences. What specifically goes wrong today, and for whom?</div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap two">
+  <div><div class="lbl">Research</div><div class="big">100</div><p style="color:var(--mute);margin-top:8px">participants interviewed</p></div>
+  <div>
+    <h3>Listening first</h3>
+    <p style="margin-top:12px">I delegated the research to my teammates, and the team interviewed 100 participants to understand their needs. We turned the pain points we heard into UX requirements and user personas that shaped the design.</p>
+    <div class="note"><b>Draft note:</b> This is the most important section for a recruiter. From your design report, add: who you interviewed (patients, family, healthcare workers?), 3 key findings with a short quote each, the personas (name, age, goal, frustration), and the UX requirements that came out of them.</div>
+  </div>
+</div></section>
+
+<style>
+.dec{padding:72px 0;background:var(--soft)}
+.dec h3.t{font-size:clamp(26px,3.4vw,36px)}
+.dec .intro{color:var(--mute);max-width:60ch;margin:10px 0 0}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center;padding:56px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row:nth-child(even) .shots{order:-1}
+.row .n{font-family:Manrope,Inter,sans-serif;font-weight:800;color:var(--plum2);font-size:15px}
+.row h4{font:700 24px/1.15 Manrope,sans-serif;margin:6px 0 12px}
+.row p{margin:0;color:var(--mute)}
+.shots{display:flex;gap:14px;justify-content:center;align-items:flex-start}
+.shots img{border-radius:16px;box-shadow:0 8px 30px #2a204a22;background:#fff}
+.shots.p img{width:min(46%,240px)}
+.shots.w img{width:100%;border-radius:14px}
+@media(max-width:780px){.row{grid-template-columns:1fr;gap:22px;padding:40px 0}.row:nth-child(even) .shots{order:0}}
+</style>
+<section class="dec"><div class="wrap">
+  <h3 class="t">Design decisions</h3>
+  <p class="intro">Highlights from the Figma prototype. The patient app is organized around four tabs: messages, calls, calendar, and settings.</p>
+  <div class="note"><b>Draft note:</b> For each decision below, add one sentence on <i>why</i>, tied to a research finding (e.g., "Participants told us…"). Right now these describe what the design does, not why.</div>
+  <div id="rows"></div>
+</div></section>
+
+<style>
+.hc{background:var(--leaf);color:#fff;padding:72px 0}
+.hc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hc .lbl{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:15px;color:#cfe6d2}
+.hc h3{font-size:clamp(26px,3.4vw,36px);margin:6px 0 14px}
+.hc p{color:#e3f0e5;margin:0 0 12px}
+.hc .shots img{width:min(44%,230px);border-radius:16px;box-shadow:0 10px 30px #0003}
+@media(max-width:780px){.hc .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hc"><div class="wrap">
+  <div>
+    <div class="lbl">Second user group</div>
+    <h3>A healthcare worker version</h3>
+    <p>Doctors and other healthcare workers get their own version with a green theme, so it's easy to tell apart from the patient app. It keeps the same settings, calls, contacts, and voice assistant features.</p>
+    <p>A doctor can open a specific patient's calendar and add a reminder or event for them, like a daily prescription, alongside the doctor's own schedule.</p>
+  </div>
+  <div class="shots"><img src="img/hc_doctor.jpg" alt="Doctor's personal calendar in the green healthcare worker theme"><img src="img/hc_patient.jpg" alt="Patient-specific calendar where the doctor can add a prescription reminder"></div>
+</div></section>
+
+<style>
+.ref{padding:72px 0}
+</style>
+<section class="ref"><div class="wrap two">
+  <div><div class="lbl">Reflection</div><h3>What I'd do next</h3></div>
+  <div>
+    <div class="note"><b>Draft note:</b> Write 3–4 sentences in your own words: what you learned, what you'd test next with real users (e.g., can older adults complete sign-up on their own?), and what you'd change in the design now. Honest reflection is one of the things design recruiters look for most.</div>
+  </div>
+</div></section>
+
+
+<style>
+.ifc-hero{background:#1f2a44;color:#fff}
+.ifc-hero .wrap{padding-top:64px;padding-bottom:64px}
+.ifc-hero .kick{color:#b9c6e4;font-weight:600;font-size:15px}
+.ifc-hero h2{font-size:clamp(34px,5vw,56px);margin:8px 0 16px}
+.ifc-hero p{font-size:19px;color:#d9e1f2;max-width:42em;margin:0}
+.ifc-hero .facts{border-top-color:#ffffff33}
+.ifc-hero .facts dt{color:#b9c6e4}
+.bars{display:grid;gap:14px;margin-top:8px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 56px;align-items:center;gap:14px}
+.bar span{font-size:15px;color:var(--mute)}
+.bar i{display:block;height:28px;border-radius:6px;background:var(--line)}
+.bar i.on{background:#3b5bab}
+.bar b{font:800 24px Manrope,Inter,sans-serif}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:28px}
+.step{background:var(--soft);border-radius:16px;padding:22px}
+.step h4{font:700 19px/1.2 Manrope,Inter,sans-serif;margin:0 0 10px}
+.step ul{margin:0;padding-left:18px;color:var(--mute);font-size:15.5px}
+.step li{margin:4px 0}
+</style>
+<section id="ifc" class="ifc-hero"><div class="wrap">
+  <div class="kick">Case study</div>
+  <h2>Redesigning UW fraternity recruitment</h2>
+  <p>As Director of Recruitment for UW's Interfraternity Council, I redesigned how students learn about, sign up for, and go through Primary Recruitment across 26 chapters. Sign-ups tripled, and I was later elected IFC President.</p>
+  <dl class="facts">
+    <div><dt>Role</dt><dd>Director of Recruitment</dd></div>
+    <div><dt>Timeline</dt><dd>Jan 2026 – Sept 2026</dd></div>
+    <div><dt>Scope</dt><dd>26 chapters</dd></div>
+    <div><dt>Result</dt><dd>Sign-ups tripled, 30 → 90</dd></div>
+  </dl>
+  <div class="note"><b>Draft note:</b> Check the timeline and "elected." Recruitment ran Sept 10–17, so I ended the timeline in Sept 2026.</div>
+</div></section>
+
+<section class="sec"><div class="wrap two">
+  <div><div class="lbl">The problem</div><h3>Interested students weren't making it to sign-up.</h3></div>
+  <div>
+    <div class="note"><b>Draft note:</b> In 2–3 sentences, describe what wasn't working before you took over. Was 30 last year's number? Where were students dropping off: not hearing about recruitment, not understanding it, or not finishing registration? What did chapters complain about? If my heading is wrong, tell me what to change it to.</div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="lbl" style="font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:15px;color:var(--plum2)">What I changed</div>
+  <h3 style="font-size:clamp(24px,3vw,32px);margin-top:6px">I treated recruitment as a journey, from first hearing about it to getting a bid.</h3>
+  <div class="steps">
+    <div class="step"><h4>Reach</h4><ul><li>Emailed students who showed interest in Greek life during summer orientation</li><li>Wrote welcome and cold-outreach emails</li><li>Made Instagram content debunking common fraternity myths</li></ul></div>
+    <div class="step"><h4>Inform</h4><ul><li>Sent a recruitment guide covering the Greek community, rushing, and each fraternity</li><li>Ran Zoom breakout sessions where students could ask questions</li></ul></div>
+    <div class="step"><h4>Register</h4><ul><li>Pointed every email to one sign-up link, including housing sign-up</li><li>Sent weekly reminders to chapter recruitment chairs on reporting new members</li></ul></div>
+    <div class="step"><h4>Recruit</h4><ul><li>Introduced a structured house tour format</li><li>Introduced a structured bid selection process, which rushees and chapters enjoyed</li></ul></div>
+  </div>
+  <div class="note"><b>Draft note:</b> Mark which of these were new ideas of yours and which already existed and you just ran. For your two or three biggest changes, add one sentence on <i>why</i> you made them.</div>
+</div></section>
+
+<section class="sec"><div class="wrap two">
+  <div><div class="lbl">Result</div><h3>Three times the sign-ups</h3></div>
+  <div>
+    <div class="bars">
+      <div class="bar"><span>Before</span><i style="width:33%"></i><b>30</b></div>
+      <div class="bar"><span>After my redesign</span><i class="on" style="width:100%"></i><b>90</b></div>
+    </div>
+    <p style="margin-top:18px">Sign-ups went from 30 to 90 across 26 chapters, and both rushees and chapters responded well to the new house tour and bid selection formats. I was then elected IFC President.</p>
+    <div class="note"><b>Draft note:</b> Add any other results you have: how many rushees got bids, chapter feedback, or a quote. Then add 2–3 sentences on what you'd do differently next year.</div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--plum);color:#fff;padding:64px 0}
+footer h2{font-size:clamp(30px,4.4vw,44px)}
+footer p{color:#e2dcf3;margin:12px 0 22px;max-width:40em}
+footer .links{display:flex;flex-wrap:wrap;gap:12px}
+footer small{display:block;margin-top:40px;color:#cfc5ee}
+</style>
+<footer id="contact"><div class="wrap">
+  <h2>Let's talk.</h2>
+  <p>I'm looking for a product design internship for Summer 2027.</p>
+  <div class="links"><a class="btn w" href="mailto:deneilb@uw.edu">deneilb@uw.edu</a></div>
+  <small>© 2026 Deneil Betfarhad</small>
+</div></footer>
+
+<script>
+{
+  const rows = [
+    {t:'One question per screen', d:'Sign-up asks one thing at a time ("What\'s your number?", "What\'s your name?") with large type and a number keypad, then lets people add the contacts they need, including their doctor or clinic staff, or invite family who aren\'t on the app yet.', img:['signup','addcontacts'], k:'p'},
+    {t:'Medications and appointments in one calendar', d:'The calendar shows medication reminders ("Take morning pill") next to appointments. Opening an appointment shows the date, time, a map of the location, and a task list such as "Bring pills" and "Bring insurance card."', img:['calendar','meeting'], k:'p'},
+    {t:'A voice assistant that suggests what to say', d:'Instead of a blank prompt, the assistant offers example requests like "Who am I calling today?" and "Add a meeting for 9:00 AM tomorrow," then answers in plain language.', img:['vui1','vui3'], k:'p'},
+    {t:'Familiar calling and messaging', d:'Calls and messages follow patterns people already know from their phones: recent conversations, an alphabetical contact list with call and video buttons, and a full-screen video call. Contacts come from the phone\'s address book.', img:['calls'], k:'w'},
+    {t:'Messages that keep family close', d:'The inbox brings together family and healthcare contacts, so a reminder from a grandchild and a check-up note from the doctor sit side by side.', img:['messages'], k:'w'},
+    {t:'Settings people can adjust', d:'Settings include a "Font and Color Changes" option, along with profile editing, notifications, and sharing.', img:['settings'], k:'w'}
+  ];
+  document.getElementById('rows').innerHTML = rows.map((r,i)=>`
+    <div class="row">
+      <div><div class="n">Decision ${i+1}</div><h4>${r.t}</h4><p>${r.d}</p></div>
+      <div class="shots ${r.k}">${r.img.map(s=>`<img src="img/${s}.jpg" alt="${r.t} screen">`).join('')}</div>
+    </div>`).join('');
+}
+</script>
+</body>
+</html>
